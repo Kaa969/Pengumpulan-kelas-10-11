@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Fungsi untuk mengecek kululusan
+        function cekkelulusan(nilai, tidakHadir) {
+        if (nilai < 75 && tidakHadir >5){
+        alert('anda tidak lulus')
+        } else {
+            alert('anda lulus')
+        }
+        }
+        // Input nilai dan jumlah tidak hadir 
+        let nilai = parseInt(prompt('masukin nilai kamu!:'))
+        let tidakHadir = parseInt(prompt('masukan jumlah tidak hadir kamu selama sekolah'))
+        // memanggil fungsi cek kelulusan 
+        cekkelulusan(nilai,tidakHadir);
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+/head>
+<body>
+
+    <div class="container">
+        <h2>hak pilih</h2>
+        <label>umur:</label>
+        <input type="number" id="umur" name="umur"/>
+
+        <p>status:</p>
+
+        <input type="radio" name="jenis_kelamin" id="sudah" checked />
+        <label>sudah menikah</label>
+        <input type="radio" name="jenis_kelamin" id="belum" />
+        <label>belum menikah</label>
+
+        <button onclick="cek()">cek</button>
+    </div>
+
+    <script>
+        function cek() {
+            let sudah = parseFloat(document.getElementById("sudah").value);
+            let belum = parseFloat(document.getElementById("belum").value);
+            let umur  = parseFloat(document.getElementById("umur").value)
+            // Logika kelulusan
+            if (nilai >= 75 or tidakhadir <= 5) {
+                alert("Anda lulus.");
+            } else {
+                alert("Anda tidak lulus.");
+            }
+        }
+    </script>
+    </body>
+    
